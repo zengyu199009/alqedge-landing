@@ -1,3 +1,13 @@
+# 安全响应头（2026-11-19 宇哥拍板，趋势研究员体检 P1：5 个安全头缺失）
+# 静态资源层安全头（覆盖所有路径）；动态页面由 next.config.js headers() 负责
+# 语法：Cloudflare _headers 文件，# 开头为注释，/* 匹配所有路径
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-ancestors 'none'
+
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
 /favicon*
