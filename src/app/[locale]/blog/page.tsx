@@ -18,8 +18,8 @@ export default async function BlogPage({
           <div className="inline-block mb-4 px-4 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-300 text-sm font-medium">
             AlphaSync Blog
           </div>
-          <h1 className="text-3xl md:text-5xl font-extrabold text-white mb-4">
-            Insights on <span className="text-gradient">AI-Powered</span> Stock
+          <h1 className="text-3xl md:text-5xl font-semibold text-white mb-4">
+            Insights on <span>AI-Powered</span> Stock
             Analysis
           </h1>
           <p className="text-lg text-gray-400 max-w-2xl">

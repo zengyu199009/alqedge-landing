@@ -128,7 +128,7 @@ export default async function BlogPostPage({
             <span className="text-gray-600">·</span>
             <span className="text-gray-500">{post.readTime}</span>
           </div>
-          <h1 className="text-3xl md:text-4xl font-extrabold text-white leading-tight mb-6">
+          <h1 className="text-3xl md:text-4xl font-semibold text-white leading-tight mb-6">
             {post.title}
           </h1>
         </div>

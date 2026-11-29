@@ -169,8 +169,8 @@ function HeroSection() {
       <ParticlesBackground />
 
       <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
-        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight mb-6 animate-fade-in-up">
-          <span className="text-gradient">{t("hero.title")}</span>
+        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold leading-tight mb-6 animate-fade-in-up">
+          <span>{t("hero.title")}</span>
           <br />
           <span className="text-white">{t("hero.tagline")}</span>
         </h1>
@@ -238,12 +238,10 @@ function FeaturesSection() {
 
   return (
     <section id="features" ref={featuresRef} className="py-24 md:py-32 bg-[#0a0a1a] relative">
-      <div className="bg-gradient-radial absolute inset-0" />
-
       <div className="relative z-10 max-w-6xl mx-auto px-6">
         <FadeInSection>
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">
-            <span className="text-gradient">{t("features.title")}</span>
+            <span>{t("features.title")}</span>
           </h2>
           <p className="text-gray-400 text-center max-w-2xl mx-auto mb-16 text-lg">
             {t("features.subtitle")}
@@ -302,12 +300,10 @@ function CTASection() {
 
   return (
     <section className="py-24 md:py-32 bg-gradient-to-b from-[#0a0a1a] to-[#1a1a3e] relative overflow-hidden">
-      <div className="absolute inset-0 bg-grid opacity-30" />
-
       <div className="relative z-10 max-w-3xl mx-auto px-6 text-center">
         <FadeInSection>
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            <span className="text-gradient">{t("cta.title")}</span>
+            <span>{t("cta.title")}</span>
           </h2>
 
           <p className="text-xl text-gray-300 mb-10">

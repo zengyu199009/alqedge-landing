@@ -66,7 +66,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href={`/${locale}`} className="flex items-center gap-2">
-            <span className="text-xl font-bold text-gradient">{t("site.brand")}</span>
+            <span className="text-xl font-bold text-white">{t("site.brand")}</span>
           </Link>
 
           {/* Desktop Nav */}
